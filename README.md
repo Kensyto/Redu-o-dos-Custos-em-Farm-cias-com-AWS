@@ -26,6 +26,8 @@ O projeto de implementação de ferramentas foi dividido em 3 etapas, cada uma c
 A implementação de ferramentas na empresa Abstergo Industries tem como esperado a redução imediata de gastos desnecessários e a melhoria na visibilidade financeira da infraestrutura em nuvem, o que aumentará a eficiência e a produtividade da empresa. Recomenda-se a continuidade da utilização das ferramentas implementadas e a busca por novas tecnologias que possam melhorar ainda mais os processos da empresa.
 
 ## Anexos
+- Dashboard de visualização de custos (PDF)
+- Relatórios de conformidade do Trusted Advisor
 - Documentação Técnica AWS
 - Planilha de Previsão de Economia
 - Guia de Melhores Práticas de FinOps
